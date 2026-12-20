@@ -36,24 +36,6 @@
     }
   },
   {
-    "stack_name": "open-webui",
-    "host": "prx1-docker",
-    "docker_host": "tcp://prx1-docker:2375",
-    "secrets": {
-      "OPENAI_API_KEY": "op://Github Actions/qw65q67e3cpwlgwb2jd4ebfuve/OPENAI_API_KEY",
-      "OPEN_WEBUI_SECRET_KEY": "op://Github Actions/qw65q67e3cpwlgwb2jd4ebfuve/OPEN_WEBUI_SECRET_KEY",
-      "OPEN_ROUTER_API_KEY": "op://Github Actions/qw65q67e3cpwlgwb2jd4ebfuve/OPEN_ROUTER_API_KEY",
-      "LITELLM_MASTER_KEY": "op://Github Actions/qw65q67e3cpwlgwb2jd4ebfuve/LITELLM_MASTER_KEY",
-      "LITELLM_SALT_KEY": "op://Github Actions/qw65q67e3cpwlgwb2jd4ebfuve/LITELLM_SALT_KEY"
-    },
-    "data": [
-      {
-        "from": "data/open-webui/litellm/litellm.yaml",
-        "to": "/data/litellm/litellm.yaml"
-      }
-    ]
-  },
-  {
     "stack_name": "syncthing",
     "host": "prx1-docker",
     "docker_host": "tcp://prx1-docker:2375"
